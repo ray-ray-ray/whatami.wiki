@@ -1,1 +1,1 @@
-Welcome to the whatami wiki!
+I am the whatami wiki!
